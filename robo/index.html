@@ -84,8 +84,11 @@
     <!-- Interactive Robot <-> Human Morph Canvas Stage -->
     <div class="figure-stage" id="figureStage">
       <div class="figure-aura" id="figureAura" aria-hidden="true"></div>
-      <canvas id="morphCanvas" class="morph-canvas" aria-label="Interaktywna postać — najedź kursorem, aby płynnie zamienić robota w człowieka"></canvas>
+      <canvas id="morphCanvas" class="morph-canvas" aria-label="Interaktywna postać — najedź kursorem, aby płynnie zamienić robota w człowieka, kliknij, aby rozbić na kawałki"></canvas>
     </div>
+
+    <!-- Fullscreen Shatter Physics Layer (unclipped flying shards across the entire viewport) -->
+    <canvas id="shatterCanvas" class="shatter-canvas" aria-hidden="true"></canvas>
 
     <!-- Ghost Outline Headline Layer IN FRONT of the Figure for Editorial Depth -->
     <div class="headline-stage headline-stage--front" id="headlineFront" aria-hidden="true">
@@ -149,7 +152,7 @@
         </div>
 
         <p class="telemetry-hint" id="telemetryHint">
-          Najedź na postać · przytrzymaj kliknięcie, by odsłonić w pełni
+          Najedź na postać · kliknij, aby rozbić ją na kawałki
         </p>
       </aside>
     </div>
